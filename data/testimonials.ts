@@ -71,7 +71,7 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     text: "We reach for the Classic Polarized Sunglasses when I'm out almost daily. Sturdy, easy to use, and includes hard case turned out to be genuinely useful.",
     image: "/products/sunglasses-classic-1.jpg",
-    location: "West Jordan, UT",
+    location: "Austin, TX",
   },
   {
     id: "10",
