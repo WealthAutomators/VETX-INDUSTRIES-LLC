@@ -32,7 +32,7 @@ export default function AboutPage() {
               balance performance, design, and lasting quality.
             </p>
             <p className="mt-4">
-              Based in West Jordan, Utah, we partner with trusted suppliers to offer premium
+              We partner with trusted suppliers to offer premium
               products without compromise. Every piece in our catalog is chosen with intention, and
               our team is dedicated to making your shopping experience fast, modern, and seamless
               from browsing to checkout.
